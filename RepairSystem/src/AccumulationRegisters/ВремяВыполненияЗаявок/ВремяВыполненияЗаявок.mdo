@@ -1,0 +1,126 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:AccumulationRegister xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="1a9e262e-598a-5d4c-8673-153bcfc4545b">
+  <producedTypes>
+    <selectionType typeId="e6682091-52f7-5404-acc5-069f31d99cd9" valueTypeId="9e046aa3-a09d-5d93-afac-a0b31c718723"/>
+    <listType typeId="0c03f90d-5a4c-51ba-be1b-faf068949e5e" valueTypeId="a9728619-4611-5051-9e5d-c20a8a280c36"/>
+    <managerType typeId="8899ee4b-9adb-5ed2-8752-aa64b1ef7aac" valueTypeId="289a8596-342a-5efb-b2f5-20f05146ebce"/>
+    <recordSetType typeId="764b6634-afed-5a67-a524-d09c555f39eb" valueTypeId="1d19abc3-27f5-597d-8359-daaf8dfab6a9"/>
+    <recordKeyType typeId="e430af02-3106-50f6-9177-ad7de63d8bee" valueTypeId="0f4c00f3-21ee-5377-aeb4-abb2f8a6a014"/>
+    <recordType typeId="ed5acbc4-00ea-5507-9ae7-a61c310d77dc" valueTypeId="31617b96-717a-5725-a4ff-8f703e8c4ece"/>
+  </producedTypes>
+  <name>ВремяВыполненияЗаявок</name>
+  <synonym>
+    <key>ru</key>
+    <value>Время выполнения заявок</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <registerType>Turnovers</registerType>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <enableTotalsSplitting>true</enableTotalsSplitting>
+  <listPresentation>
+    <key>ru</key>
+    <value>Время выполнения заявок</value>
+  </listPresentation>
+  <explanation>
+    <key>ru</key>
+    <value>Обороты фактического и нормативного времени по выполненным заявкам</value>
+  </explanation>
+  <resources uuid="7ec35e2f-25b0-5aea-a421-0ca6372779d6">
+    <name>ВремяЧасов</name>
+    <synonym>
+      <key>ru</key>
+      <value>Фактическое время, ч</value>
+    </synonym>
+    <type>
+      <types>Number</types>
+      <numberQualifiers>
+        <precision>10</precision>
+        <scale>2</scale>
+        <nonNegative>true</nonNegative>
+      </numberQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </resources>
+  <resources uuid="afadc2f5-129a-59d2-9c61-c00e03546c5e">
+    <name>НормативноеВремяЧасов</name>
+    <synonym>
+      <key>ru</key>
+      <value>Нормативное время, ч</value>
+    </synonym>
+    <type>
+      <types>Number</types>
+      <numberQualifiers>
+        <precision>10</precision>
+        <scale>2</scale>
+        <nonNegative>true</nonNegative>
+      </numberQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </resources>
+  <resources uuid="d6440865-faf0-527b-9323-c5ec66c186cb">
+    <name>КоличествоЗаявок</name>
+    <synonym>
+      <key>ru</key>
+      <value>Количество заявок</value>
+    </synonym>
+    <type>
+      <types>Number</types>
+      <numberQualifiers>
+        <precision>10</precision>
+        <nonNegative>true</nonNegative>
+      </numberQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </resources>
+  <dimensions uuid="8557ed89-4c50-5c67-97ef-d56fbfefe462">
+    <name>Исполнитель</name>
+    <synonym>
+      <key>ru</key>
+      <value>Исполнитель</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.Сотрудники</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </dimensions>
+  <dimensions uuid="55b934ce-a861-5c0c-8dce-1739ad901c48">
+    <name>ВидНеисправности</name>
+    <synonym>
+      <key>ru</key>
+      <value>Вид неисправности</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.ВидыНеисправностей</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </dimensions>
+  <dimensions uuid="7010bcd0-104e-5894-8b28-e2c534efd39d">
+    <name>Оборудование</name>
+    <synonym>
+      <key>ru</key>
+      <value>Оборудование</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.Оборудование</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </dimensions>
+</mdclass:AccumulationRegister>

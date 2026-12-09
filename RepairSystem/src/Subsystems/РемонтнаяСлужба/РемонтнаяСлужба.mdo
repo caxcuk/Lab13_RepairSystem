@@ -13,4 +13,6 @@
   </explanation>
   <content>Catalog.Оборудование</content>
   <content>Document.ЗаявкаНаРемонт</content>
+  <content>InformationRegister.ИсторияСтатусовЗаявок</content>
+  <content>AccumulationRegister.ВремяВыполненияЗаявок</content>
 </mdclass:Subsystem>
