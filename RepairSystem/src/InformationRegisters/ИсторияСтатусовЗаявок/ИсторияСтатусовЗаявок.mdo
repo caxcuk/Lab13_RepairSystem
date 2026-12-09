@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:InformationRegister xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="a42684ae-229c-5781-b503-f3881cb4ac2f">
+  <producedTypes>
+    <selectionType typeId="fe999216-836a-5172-ba32-7fe33a9962d7" valueTypeId="83839d85-5ba6-505a-9fa9-83f70ec54f23"/>
+    <listType typeId="36969815-abc2-56a0-b4d7-5893be13d1b4" valueTypeId="50ff4405-d71b-5d2d-ab07-cc689ab577f1"/>
+    <managerType typeId="e16db7b3-dc92-58ad-83cc-cb5b8ac12b2f" valueTypeId="8fac775e-d162-5f88-b114-b6e8b7b1f315"/>
+    <recordSetType typeId="3c5baa87-4094-5ed4-9eb6-9e8d0517c7d1" valueTypeId="c8da95c8-3395-5f43-b51c-3f0d00a0d3cf"/>
+    <recordKeyType typeId="81405671-8e10-5e63-859e-00391feb5189" valueTypeId="2508108c-8e69-5a52-9ea4-9f2929ec0b78"/>
+    <recordType typeId="48b176a7-be6f-590e-bcbe-fb19582694d6" valueTypeId="389486e8-502a-54aa-bedf-fa39041d78ed"/>
+    <recordManagerType typeId="86205bdf-038c-5028-9057-504966727f57" valueTypeId="af0532ea-5186-559a-be03-984d669fc2ea"/>
+  </producedTypes>
+  <name>ИсторияСтатусовЗаявок</name>
+  <synonym>
+    <key>ru</key>
+    <value>Статусы заявок (история)</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <editType>InDialog</editType>
+  <informationRegisterPeriodicity>Second</informationRegisterPeriodicity>
+  <writeMode>RecorderSubordinate</writeMode>
+  <mainFilterOnPeriod>true</mainFilterOnPeriod>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <listPresentation>
+    <key>ru</key>
+    <value>Статусы заявок (история)</value>
+  </listPresentation>
+  <explanation>
+    <key>ru</key>
+    <value>История смены статусов заявок (периодический, подчинён регистратору)</value>
+  </explanation>
+  <resources uuid="375def21-1407-5c2b-950e-5f3be5220b8d">
+    <name>Статус</name>
+    <synonym>
+      <key>ru</key>
+      <value>Статус</value>
+    </synonym>
+    <type>
+      <types>EnumRef.СтатусыЗаявок</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillChecking>ShowError</fillChecking>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </resources>
+  <attributes uuid="7e650ffb-a9df-5d7f-b290-fc862621d0ec">
+    <name>Исполнитель</name>
+    <synonym>
+      <key>ru</key>
+      <value>Исполнитель</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.Сотрудники</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="706019a4-5f8a-55d9-9789-ec470ca43413">
+    <name>Комментарий</name>
+    <synonym>
+      <key>ru</key>
+      <value>Комментарий</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>200</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:StringValue">
+      <value></value>
+    </fillValue>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <dimensions uuid="94d8a4c0-065d-561e-b8eb-c25ca0f4722f">
+    <name>Заявка</name>
+    <synonym>
+      <key>ru</key>
+      <value>Заявка</value>
+    </synonym>
+    <type>
+      <types>DocumentRef.ЗаявкаНаРемонт</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillChecking>ShowError</fillChecking>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <denyIncompleteValues>true</denyIncompleteValues>
+    <master>true</master>
+    <mainFilter>true</mainFilter>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </dimensions>
+</mdclass:InformationRegister>

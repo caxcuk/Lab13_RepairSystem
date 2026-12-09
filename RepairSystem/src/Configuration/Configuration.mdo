@@ -45,4 +45,6 @@
   <enums>Enum.ТипыОборудования</enums>
   <enums>Enum.ПриоритетыЗаявок</enums>
   <enums>Enum.СтатусыЗаявок</enums>
+  <informationRegisters>InformationRegister.ИсторияСтатусовЗаявок</informationRegisters>
+  <accumulationRegisters>AccumulationRegister.ВремяВыполненияЗаявок</accumulationRegisters>
 </mdclass:Configuration>
