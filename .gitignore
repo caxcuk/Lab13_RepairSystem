@@ -1,0 +1,27 @@
+# Рабочая область Eclipse / 1C:EDT
+.metadata/
+.recommenders/
+RemoteSystemsTempFiles/
+*.tmp
+*.bak
+*.log
+
+# Информационные базы и временные файлы платформы
+*.1CD
+*.1cd
+*.cfl
+*.lgf
+*.lgp
+*.lck
+infobase/
+ib/
+
+# Выгрузки (храним в LFS только если действительно нужны)
+build/
+
+# ОС и редакторы
+Thumbs.db
+desktop.ini
+.DS_Store
+.vscode/
+.idea/
