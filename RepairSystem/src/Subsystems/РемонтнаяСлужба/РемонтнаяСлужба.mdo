@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Subsystem xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="60487b2c-e5ec-5b12-94d8-917716d19a87">
+  <name>РемонтнаяСлужба</name>
+  <synonym>
+    <key>ru</key>
+    <value>Ремонтная служба</value>
+  </synonym>
+  <includeHelpInContents>true</includeHelpInContents>
+  <includeInCommandInterface>true</includeInCommandInterface>
+  <explanation>
+    <key>ru</key>
+    <value>Приём и выполнение заявок на ремонт оборудования</value>
+  </explanation>
+</mdclass:Subsystem>

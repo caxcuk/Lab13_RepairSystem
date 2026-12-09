@@ -35,4 +35,7 @@
     </synonym>
     <languageCode>ru</languageCode>
   </languages>
+  <subsystems>Subsystem.РемонтнаяСлужба</subsystems>
+  <subsystems>Subsystem.НСИ</subsystems>
+  <commonModules>CommonModule.РемонтСервер</commonModules>
 </mdclass:Configuration>
