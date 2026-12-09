@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Report xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="e4ff85e7-99e2-55e1-aa3f-5ac693260210">
+  <producedTypes>
+    <objectType typeId="7b6b90c5-5cb6-535a-bcbb-846681f8b43e" valueTypeId="64eb9abc-e635-5590-9297-ea41e22fd908"/>
+    <managerType typeId="df68ee80-7996-5470-ac68-7ed9da573e10" valueTypeId="5e07c421-ad2f-52aa-a73b-584504d62f47"/>
+  </producedTypes>
+  <name>РейтингНеисправностей</name>
+  <synonym>
+    <key>ru</key>
+    <value>Рейтинг неисправностей</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <mainDataCompositionSchema>Report.РейтингНеисправностей.Template.ОсновнаяСхемаКомпоновкиДанных</mainDataCompositionSchema>
+  <explanation>
+    <key>ru</key>
+    <value>Самые частые виды неисправностей по проведённым заявкам</value>
+  </explanation>
+  <templates uuid="d92cd5c9-3657-52d9-89bd-b24676e97326">
+    <name>ОсновнаяСхемаКомпоновкиДанных</name>
+    <synonym>
+      <key>ru</key>
+      <value>Основная схема компоновки данных</value>
+    </synonym>
+    <templateType>DataCompositionSchema</templateType>
+  </templates>
+</mdclass:Report>

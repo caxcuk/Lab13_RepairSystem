@@ -15,4 +15,6 @@
   <content>Document.ЗаявкаНаРемонт</content>
   <content>InformationRegister.ИсторияСтатусовЗаявок</content>
   <content>AccumulationRegister.ВремяВыполненияЗаявок</content>
+  <content>Report.ЗагруженностьРемонтнойСлужбы</content>
+  <content>Report.РейтингНеисправностей</content>
 </mdclass:Subsystem>

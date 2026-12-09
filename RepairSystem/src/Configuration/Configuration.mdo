@@ -37,6 +37,8 @@
   </languages>
   <subsystems>Subsystem.РемонтнаяСлужба</subsystems>
   <subsystems>Subsystem.НСИ</subsystems>
+  <roles>Role.ПолныеПрава</roles>
+  <roles>Role.Мастер</roles>
   <commonModules>CommonModule.РемонтСервер</commonModules>
   <catalogs>Catalog.Сотрудники</catalogs>
   <catalogs>Catalog.ВидыНеисправностей</catalogs>
@@ -45,6 +47,8 @@
   <enums>Enum.ТипыОборудования</enums>
   <enums>Enum.ПриоритетыЗаявок</enums>
   <enums>Enum.СтатусыЗаявок</enums>
+  <reports>Report.ЗагруженностьРемонтнойСлужбы</reports>
+  <reports>Report.РейтингНеисправностей</reports>
   <informationRegisters>InformationRegister.ИсторияСтатусовЗаявок</informationRegisters>
   <accumulationRegisters>AccumulationRegister.ВремяВыполненияЗаявок</accumulationRegisters>
 </mdclass:Configuration>

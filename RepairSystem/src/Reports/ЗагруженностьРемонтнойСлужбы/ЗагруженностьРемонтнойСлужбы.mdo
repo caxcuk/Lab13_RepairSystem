@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Report xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="5f0210b6-69dd-585f-9b59-a71ba949e41b">
+  <producedTypes>
+    <objectType typeId="bb3b4738-ad6c-5414-b784-ecf794a8a9e9" valueTypeId="87afdfaf-fccb-57ca-86a8-aaa204bbe6b3"/>
+    <managerType typeId="26f29fb1-8ce2-5fdb-8655-494f2002e630" valueTypeId="9dbca60c-c2db-5e9a-b994-60f52f127403"/>
+  </producedTypes>
+  <name>ЗагруженностьРемонтнойСлужбы</name>
+  <synonym>
+    <key>ru</key>
+    <value>Загруженность ремонтной службы</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <mainDataCompositionSchema>Report.ЗагруженностьРемонтнойСлужбы.Template.ОсновнаяСхемаКомпоновкиДанных</mainDataCompositionSchema>
+  <explanation>
+    <key>ru</key>
+    <value>Фактическое и нормативное время выполненных заявок по мастерам</value>
+  </explanation>
+  <templates uuid="2f56c631-3c46-5c68-8083-e2c209fe8b3d">
+    <name>ОсновнаяСхемаКомпоновкиДанных</name>
+    <synonym>
+      <key>ru</key>
+      <value>Основная схема компоновки данных</value>
+    </synonym>
+    <templateType>DataCompositionSchema</templateType>
+  </templates>
+</mdclass:Report>
