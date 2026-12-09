@@ -38,4 +38,7 @@
   <subsystems>Subsystem.РемонтнаяСлужба</subsystems>
   <subsystems>Subsystem.НСИ</subsystems>
   <commonModules>CommonModule.РемонтСервер</commonModules>
+  <documents>Document.ЗаявкаНаРемонт</documents>
+  <enums>Enum.ПриоритетыЗаявок</enums>
+  <enums>Enum.СтатусыЗаявок</enums>
 </mdclass:Configuration>
