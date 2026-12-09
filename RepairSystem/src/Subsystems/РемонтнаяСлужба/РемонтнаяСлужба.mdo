@@ -11,5 +11,6 @@
     <key>ru</key>
     <value>Приём и выполнение заявок на ремонт оборудования</value>
   </explanation>
+  <content>Catalog.Оборудование</content>
   <content>Document.ЗаявкаНаРемонт</content>
 </mdclass:Subsystem>
