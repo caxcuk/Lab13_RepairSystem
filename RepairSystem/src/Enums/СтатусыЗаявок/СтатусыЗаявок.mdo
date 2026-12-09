@@ -20,6 +20,13 @@
       <value>Новая</value>
     </synonym>
   </enumValues>
+  <enumValues uuid="dbfa6ad2-b9d5-56c1-bd11-640c8367c1ef">
+    <name>НаСогласовании</name>
+    <synonym>
+      <key>ru</key>
+      <value>На согласовании</value>
+    </synonym>
+  </enumValues>
   <enumValues uuid="7114a2c1-23cd-5faf-9461-f9e3a88ab961">
     <name>ВРаботе</name>
     <synonym>

@@ -17,4 +17,6 @@
   <content>AccumulationRegister.ВремяВыполненияЗаявок</content>
   <content>Report.ЗагруженностьРемонтнойСлужбы</content>
   <content>Report.РейтингНеисправностей</content>
+  <content>BusinessProcess.СогласованиеЗаявки</content>
+  <content>Task.ЗадачаРемонтнойСлужбы</content>
 </mdclass:Subsystem>
