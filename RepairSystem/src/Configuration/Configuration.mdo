@@ -16,7 +16,7 @@
   <usePurposes>PersonalComputer</usePurposes>
   <scriptVariant>Russian</scriptVariant>
   <vendor>Команда Lab13: Такун А., Смольянинов Г.</vendor>
-  <version>0.1.0</version>
+  <version>1.0.0</version>
   <defaultLanguage>Language.Русский</defaultLanguage>
   <briefInformation>
     <key>ru</key>
