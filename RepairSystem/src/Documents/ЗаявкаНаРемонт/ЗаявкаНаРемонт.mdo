@@ -37,6 +37,8 @@
   <checkUnique>true</checkUnique>
   <autonumbering>true</autonumbering>
   <registerRecordsDeletion>AutoDeleteOnUnpost</registerRecordsDeletion>
+  <registerRecords>InformationRegister.ИсторияСтатусовЗаявок</registerRecords>
+  <registerRecords>AccumulationRegister.ВремяВыполненияЗаявок</registerRecords>
   <postInPrivilegedMode>true</postInPrivilegedMode>
   <unpostInPrivilegedMode>true</unpostInPrivilegedMode>
   <attributes uuid="1158655f-03a8-5bfe-b760-45dae78c4722">
