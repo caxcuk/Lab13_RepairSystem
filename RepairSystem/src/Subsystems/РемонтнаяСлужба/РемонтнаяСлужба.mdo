@@ -13,4 +13,6 @@
   </explanation>
   <content>Catalog.Оборудование</content>
   <content>Document.ЗаявкаНаРемонт</content>
+  <content>Report.ЗагруженностьРемонтнойСлужбы</content>
+  <content>Report.РейтингНеисправностей</content>
 </mdclass:Subsystem>

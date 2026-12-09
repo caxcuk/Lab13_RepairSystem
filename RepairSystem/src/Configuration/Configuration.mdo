@@ -45,4 +45,6 @@
   <enums>Enum.ТипыОборудования</enums>
   <enums>Enum.ПриоритетыЗаявок</enums>
   <enums>Enum.СтатусыЗаявок</enums>
+  <reports>Report.ЗагруженностьРемонтнойСлужбы</reports>
+  <reports>Report.РейтингНеисправностей</reports>
 </mdclass:Configuration>
