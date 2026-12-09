@@ -38,4 +38,8 @@
   <subsystems>Subsystem.РемонтнаяСлужба</subsystems>
   <subsystems>Subsystem.НСИ</subsystems>
   <commonModules>CommonModule.РемонтСервер</commonModules>
+  <catalogs>Catalog.Сотрудники</catalogs>
+  <catalogs>Catalog.ВидыНеисправностей</catalogs>
+  <catalogs>Catalog.Оборудование</catalogs>
+  <enums>Enum.ТипыОборудования</enums>
 </mdclass:Configuration>

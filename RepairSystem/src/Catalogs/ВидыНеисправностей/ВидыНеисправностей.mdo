@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Catalog xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="26e0fb7d-1cd1-5e8b-9049-c0229200e62b">
+  <producedTypes>
+    <objectType typeId="d50f3b55-ea80-54c2-8615-05f6a8bec10a" valueTypeId="de1be32f-d295-524f-a166-3231e1bb0767"/>
+    <refType typeId="bbd557c5-0f59-5bf1-97e6-949687886d65" valueTypeId="363acb99-9f85-5571-a3fd-1459d5f4e634"/>
+    <selectionType typeId="370bc3d1-280e-53b2-b483-a928d3046a4f" valueTypeId="08aad05c-c7d1-5305-a309-6a8b1ae13f0e"/>
+    <listType typeId="c8ec9621-1978-5e0e-8b6b-47126c8b8e3a" valueTypeId="78fe3b38-b618-5412-87a9-25d179b621c1"/>
+    <managerType typeId="64c2409b-0bf4-522b-b414-adc418d560a2" valueTypeId="941abc69-9fb1-5fa4-8754-150cd093f203"/>
+  </producedTypes>
+  <name>ВидыНеисправностей</name>
+  <synonym>
+    <key>ru</key>
+    <value>Виды неисправностей</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <inputByString>Catalog.ВидыНеисправностей.StandardAttribute.Description</inputByString>
+  <inputByString>Catalog.ВидыНеисправностей.StandardAttribute.Code</inputByString>
+  <fullTextSearchOnInputByString>DontUse</fullTextSearchOnInputByString>
+  <createOnInput>Use</createOnInput>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <fullTextSearch>Use</fullTextSearch>
+  <objectPresentation>
+    <key>ru</key>
+    <value>Вид неисправности</value>
+  </objectPresentation>
+  <listPresentation>
+    <key>ru</key>
+    <value>Виды неисправностей</value>
+  </listPresentation>
+  <explanation>
+    <key>ru</key>
+    <value>Классификатор неисправностей с нормативным временем ремонта</value>
+  </explanation>
+  <levelCount>2</levelCount>
+  <foldersOnTop>true</foldersOnTop>
+  <codeLength>9</codeLength>
+  <descriptionLength>100</descriptionLength>
+  <codeType>String</codeType>
+  <codeAllowedLength>Variable</codeAllowedLength>
+  <checkUnique>true</checkUnique>
+  <autonumbering>true</autonumbering>
+  <defaultPresentation>AsDescription</defaultPresentation>
+  <editType>InDialog</editType>
+  <quickChoice>true</quickChoice>
+  <choiceMode>BothWays</choiceMode>
+  <attributes uuid="c7ff0e1c-ca8a-5dcb-b564-787b6d341fdc">
+    <name>НормативноеВремяЧасов</name>
+    <synonym>
+      <key>ru</key>
+      <value>Нормативное время, ч</value>
+    </synonym>
+    <type>
+      <types>Number</types>
+      <numberQualifiers>
+        <precision>5</precision>
+        <scale>2</scale>
+        <nonNegative>true</nonNegative>
+      </numberQualifiers>
+    </type>
+    <toolTip>
+      <key>ru</key>
+      <value>Плановая трудоёмкость устранения в часах</value>
+    </toolTip>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillChecking>ShowError</fillChecking>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="f6d3b9e0-87bf-5f49-affe-2a244d591e35">
+    <name>Сложность</name>
+    <synonym>
+      <key>ru</key>
+      <value>Сложность (1–5)</value>
+    </synonym>
+    <type>
+      <types>Number</types>
+      <numberQualifiers>
+        <precision>1</precision>
+        <nonNegative>true</nonNegative>
+      </numberQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillChecking>ShowError</fillChecking>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="e2be4c59-7c96-59ea-9a4c-b36e82279a5c">
+    <name>Описание</name>
+    <synonym>
+      <key>ru</key>
+      <value>Описание</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers/>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:StringValue">
+      <value></value>
+    </fillValue>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+</mdclass:Catalog>

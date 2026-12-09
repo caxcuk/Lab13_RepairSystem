@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Enum xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="33c903a0-2be0-58ba-a292-52201f55a85f">
+  <producedTypes>
+    <refType typeId="3c36976f-abd0-5c35-9fa2-2d4eb0b23c49" valueTypeId="13c4a049-8735-58ed-ade3-2199682b3292"/>
+    <listType typeId="2a2cbc0a-ce2c-5862-9a19-91ee933ea285" valueTypeId="9a594449-6f0c-599a-8d8d-b728c39a5732"/>
+    <managerType typeId="02ce0c7b-a3bf-571e-8673-55aa070c7d23" valueTypeId="afdc607c-df91-5160-baa0-bd0b533e49af"/>
+  </producedTypes>
+  <name>ТипыОборудования</name>
+  <synonym>
+    <key>ru</key>
+    <value>Типы оборудования</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <quickChoice>true</quickChoice>
+  <choiceMode>BothWays</choiceMode>
+  <enumValues uuid="d57b7f58-2c7b-5f8a-814f-3c49a2fcd3ff">
+    <name>Компьютер</name>
+    <synonym>
+      <key>ru</key>
+      <value>Компьютер</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="14660909-2116-53b4-b3fa-50194721b497">
+    <name>Ноутбук</name>
+    <synonym>
+      <key>ru</key>
+      <value>Ноутбук</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="50d7c56b-ae6a-58b2-8360-c9925eb57b11">
+    <name>Монитор</name>
+    <synonym>
+      <key>ru</key>
+      <value>Монитор</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="daa011ff-c617-502f-8caf-dd2e3703f18a">
+    <name>Принтер</name>
+    <synonym>
+      <key>ru</key>
+      <value>Принтер</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="3689bf51-678f-54f2-b645-41345caf7795">
+    <name>МФУ</name>
+    <synonym>
+      <key>ru</key>
+      <value>МФУ</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="38d9aeed-bea0-55e2-b0b4-e43b6f12f667">
+    <name>СетевоеОборудование</name>
+    <synonym>
+      <key>ru</key>
+      <value>Сетевое оборудование</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="b32048df-a23c-5d62-91d8-49ed8626a23b">
+    <name>Прочее</name>
+    <synonym>
+      <key>ru</key>
+      <value>Прочее</value>
+    </synonym>
+  </enumValues>
+</mdclass:Enum>
